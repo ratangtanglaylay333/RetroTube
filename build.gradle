@@ -1,0 +1,27 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.retro.youtube'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'com.retro.youtube'
+        minSdk 28
+        targetSdk 34
+        versionCode 1
+        versionName '1.0.0'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    // Chrome Custom Tabs provides current YouTube pages and Google sign-in
+    // without embedding a password form or storing account credentials.
+    implementation 'androidx.browser:browser:1.8.0'
+}
